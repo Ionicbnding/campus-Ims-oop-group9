@@ -1,1 +1,1 @@
-
+from student import StudentProfile
